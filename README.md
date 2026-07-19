@@ -208,7 +208,7 @@ Interactive Automotive Showroom
 
 - Contribute to Open Source
 
-- Reach 1000+ GitHub Contributions
+- Reach 100+ GitHub Contributions
 
 ---
 
